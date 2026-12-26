@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#092a24"><title>Krikbuzz Live · Match centre</title>
+<link rel="stylesheet" href="/arena.css"><link rel="manifest" href="/manifest.webmanifest">
+<script type="module" src="/match.js"></script></head>
+<body>
+<nav><h1><i>///</i> Krikbuzz <em>Live</em></h1><button id="account">Sign in</button></nav>
+<main>
+<header>
+<svg viewBox="0 0 400 300" aria-hidden="true">
+<defs><pattern id="grass" width="60" height="40" patternUnits="userSpaceOnUse"><rect width="30" height="40" fill="#fff" opacity=".05"/></pattern></defs>
+<g transform="rotate(26 200 150)" stroke="#edffc5" fill="none">
+<ellipse cx="200" cy="150" rx="175" ry="136" fill="url(#grass)" stroke-width="3"/>
+<ellipse cx="200" cy="150" rx="165" ry="127" stroke-dasharray="3 4"/>
+<rect x="127" y="41" width="146" height="218" rx="73" stroke-dasharray="5 4"/>
+<path d="M180 97h40v106h-40z" fill="#fbe8ae" opacity=".6"/><path d="M174 107h52M174 193h52M194 100h12M194 200h12" stroke-width="3"/>
+<path d="M200 193Q257 45 334 82" stroke="#d2ff65" stroke-width="3"/><circle cx="334" cy="82" r="8" fill="#ff7848"/>
+</g></svg>
+<div class="meta"><b id="status" role="status">Connecting</b> T20 &nbsp; / &nbsp; SIMULATION</div>
+<h2 id="teams">Chennai v Bengaluru</h2>
+<div id="score" aria-live="polite">—</div>
+<div id="stats">Loading scorecard…</div>
+<div id="recent"></div>
+</header>
+<div id="notice" role="alert"></div>
+<div class="layout">
+<div>
+<section><small>THE CREASE</small><h2>Scorecard</h2><table><thead><tr><th>Batter</th><th>R</th><th>B</th><th>SR</th></tr></thead><tbody id="bat"></tbody></table><p id="bowl"></p></section>
+<section><small>LIVE WIRE</small><h2>Ball by ball</h2><div id="feed">Waiting for play…</div></section>
+</div>
+<div>
+<section class="pick"><small id="round">NEXT OVER</small><h2>How many runs?</h2><div id="choices"><button>0-5</button><button>6-10</button><button>11+</button></div>
+<p id="result">10 points for a hit · 3 for the adjacent range</p>
+<details open><summary>Leaderboard</summary><ol id="rank"></ol></details></section>
+<section><small>✦ MATCH DESK</small><h2>Ask the match</h2>
+<form id="ask"><input required name="question" maxlength="240" placeholder="Who is the top scorer?" aria-label="Question"><button>Ask</button></form>
+<button id="voice" hidden>Use voice</button><p id="answer" role="status"></p></section>
+<section><small>STANDS</small><h2>Fan chat</h2><div id="chat" role="log"></div><form id="say"><input required name="text" maxlength="200" placeholder="Join the conversation" aria-label="Chat message"><button>Send</button></form></section>
+</div></div>
+<footer>Krikbuzz Live &nbsp; / &nbsp; Designed for match day by <a href="https://github.com/Elango-V-2006">Elango V</a></footer>
+</main>
+<dialog><form id="auth"><button type="button" id="close" aria-label="Close">×</button><h2>Join the stands</h2>
+<input name="name" placeholder="Display name for signup" maxlength="32" aria-label="Display name">
+<input name="email" type="email" autocomplete="email" required placeholder="Email" aria-label="Email">
+<input name="password" type="password" required minlength="6" placeholder="Password · 6+ characters" aria-label="Password">
+<p role="alert" id="error"></p><button value="login">Log in</button> <button value="signup">Sign up</button></form></dialog>
+</body></html>
