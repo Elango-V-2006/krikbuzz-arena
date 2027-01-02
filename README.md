@@ -2,6 +2,18 @@
 
 A phone-first cricket match centre for the India AI Open. Chennai and Bengaluru alternate simulated 20-over innings. Each ball arrives every 2.4 seconds during active service. The scorecard is public. Sign in to predict the next over and join chat.
 
+## Follow one delivery
+
+Start with the [innings simulator](./cricket.js), then follow the event through the [Node.js server](./app.js) to the [browser scorecard](./web/match.js). The [inference layer](./intelligence.js) handles language features separately from scoring.
+
+| To explore | Try this |
+| --- | --- |
+| Public scorecard | Watch a ball arrive and compare the score with the over history. |
+| Fan predictions | Make a next-over pick, then check the leaderboard after the over ends. |
+| Match questions | Ask “Last ball?” and compare the answer with the latest delivery. |
+
+[Architecture decisions](./ARCHITECTURE.md) · [Integration tests](./arena.test.js)
+
 ## Run locally
 
 Use Node 24 with built-in SQLite.
